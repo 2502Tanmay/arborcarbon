@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Offline - ArborCarbon</title>
+    <style>
+      :root { --forest: #14532d; --saffron: #e67e22; --bg: #f2f2f0; --tx: #1a1a1a; --mut: #5f6368; }
+      html, body { margin: 0; height: 100%; }
+      body {
+        display: grid; place-items: center; padding: 24px;
+        background: var(--bg); color: var(--tx);
+        font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif; font-size: 14px;
+      }
+      .card {
+        width: min(430px, 100%); background: #fff;
+        border: 1px solid #d9d9d9; border-radius: 6px;
+        border-top: 3px solid var(--saffron); padding: 24px;
+      }
+      .mark {
+        width: 32px; height: 32px; display: grid; place-items: center;
+        background: var(--forest); color: #f7f5ef; border-radius: 3px;
+        font-weight: 800; font-size: 16px; margin-bottom: 14px;
+      }
+      h1 { font-size: 17px; margin: 0 0 8px; }
+      p { margin: 0 0 8px; color: var(--mut); line-height: 1.5; }
+      button {
+        margin-top: 12px; width: 100%; min-height: 38px;
+        background: var(--forest); color: #fff; border: 1px solid var(--forest);
+        border-radius: 4px; font: inherit; font-weight: 600; cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="mark" aria-hidden="true">A</div>
+      <h1>No connection</h1>
+      <p>
+        ArborCarbon needs the network to read the tree register. Reconnect and reload - the app opens
+        where you left it, and no offline figures are shown in place of live data.
+      </p>
+      <button type="button" onclick="location.replace('/dashboard')">Try again</button>
+    </main>
+  </body>
+</html>

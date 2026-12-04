@@ -1,0 +1,45 @@
+# Secrets (never commit real keys)
+.env
+.env.*
+!.env.example
+*.secret
+backend-secrets.properties
+
+# Local runtime data
+data/jwt.secret
+data/platform.db
+data/uploads/
+uploads/
+
+# Logs
+*.log
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# Java / Maven
+target/
+*.class
+
+# Archives and local tooling
+*.zip
+.freebuff/
+.cloud-attachments/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

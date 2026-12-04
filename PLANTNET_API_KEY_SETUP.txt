@@ -1,0 +1,16 @@
+PlantNet API key setup (Windows Git Bash)
+
+1. Revoke the key that was pasted into chat and create a replacement in your PlantNet account.
+2. Open a NEW Git Bash window in the project root.
+3. Set the key for this terminal session (replace the placeholder locally; do not commit it):
+   export PLANTNET_API_KEY='PASTE_YOUR_NEW_KEY_HERE'
+4. Start the application from the SAME Git Bash window:
+   ./start-all.bat
+
+The Spring Boot backend reads PLANTNET_API_KEY through application.properties.
+The Python AI service reads the same environment variable directly.
+Do not put the key in source files, package files, screenshots, or Git commits.
+
+For persistent Windows user-level configuration, you may instead run this in PowerShell:
+   [Environment]::SetEnvironmentVariable('PLANTNET_API_KEY', 'PASTE_YOUR_NEW_KEY_HERE', 'User')
+Then close and reopen terminals before running start-all.bat.

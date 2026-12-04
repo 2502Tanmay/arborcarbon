@@ -1,0 +1,5 @@
+-r requirements.txt
+# Trained species / health / age models (CPU builds also work; install a CUDA
+# build from https://pytorch.org for GPU training).
+torch>=2.1,<3
+torchvision>=0.16,<1
